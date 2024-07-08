@@ -86,7 +86,8 @@ Pani-Genie is an innovative chatbot application based on the [Ayushma](https://g
        - Login to [OpenAI API](https://login-openai-api)
        - Go to the API-Keys section and create a new key
        - Save it to a notepad
-       ![Set OPENAI](https://github.com/aaronjjean/panigeniefork/blob/cf8318a6b0e7971bd64930fb90a97f254b6629c2/documentation_git/backend_setup5_apikeys.png)
+       
+![Set OPENAI](https://github.com/aaronjjean/panigeniefork/blob/cf8318a6b0e7971bd64930fb90a97f254b6629c2/documentation_git/backend_setup5_apikeys.png)
        ![Set OPENAI](https://github.com/aaronjjean/panigeniefork/blob/cf8318a6b0e7971bd64930fb90a97f254b6629c2/documentation_git/backend_setup5_apikeys2.png)
      - Login to [Pinecone](https://pinecone-login)
        - Go to the API-keys section and copy the default key
