@@ -145,7 +145,6 @@ Pani-Genie is an innovative chatbot application based on the [Ayushma](https://g
 
 4. **Set the Project as Default**
    - Select the "is default" option
-   ![Set as default](https://github.com/aaronjjean/panigeniefork/blob/cf8318a6b0e7971bd64930fb90a97f254b6629c2/documentation_git/backend_setup8_project3.png)
 
 
 ## MAC SETUP 
