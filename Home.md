@@ -154,6 +154,7 @@ Pani-Genie is an innovative chatbot application based on the [Ayushma](https://g
     ```ini
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     ```
+2. **Add brew to the environment variable**
 
 ## Login to the Application
 
