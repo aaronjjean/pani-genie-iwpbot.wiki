@@ -140,10 +140,13 @@ Pani-Genie is an innovative chatbot application based on the [Ayushma](https://g
    - Add a new project with a prompt
    - Fill in all required details
 
-   ![Add New Project](https://github.com/aaronjjean/panigeniefork/blob/cf8318a6b0e7971bd64930fb90a97f254b6629c2/documentation_git/backend_setup7_superser.png)
+   ![Add New Project](https://github.com/aaronjjean/panigeniefork/blob/cf8318a6b0e7971bd64930fb90a97f254b6629c2/documentation_git/backend_setup8_project.png)
+   ![Add New Project](https://github.com/aaronjjean/panigeniefork/blob/cf8318a6b0e7971bd64930fb90a97f254b6629c2/documentation_git/backend_setup8_project2.png)
 
 4. **Set the Project as Default**
    - Select the "is default" option
+   ![Set as default](https://github.com/aaronjjean/panigeniefork/blob/cf8318a6b0e7971bd64930fb90a97f254b6629c2/documentation_git/backend_setup8_project3.png)
+
 
 ## MAC SETUP 
 1. **Install Brew**
