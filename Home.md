@@ -7,7 +7,7 @@ Pani-Genie is an innovative chatbot application based on the [Ayushma](https://g
    - Open the setup
    - Follow the installation instructions
 
-   (![vscode download](https://github.com/aaronjjean/panigeniefork/blob/cf8318a6b0e7971bd64930fb90a97f254b6629c2/documentation_git/download_vs.png))
+   ![vscode download](https://github.com/aaronjjean/panigeniefork/blob/cf8318a6b0e7971bd64930fb90a97f254b6629c2/documentation_git/download_vs.png)
 2. **Download Git**
    - [Download Git for Windows](https://git-scm.com/download/win)
    - Select "Clone a repository"
